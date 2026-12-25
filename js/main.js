@@ -142,3 +142,46 @@
     }, { passive: true });
   }
 })();
+
+/* ===== V2 ===== */
+(function () {
+  'use strict';
+  var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  /* Navbar: transparan di atas hero, solid setelah scroll atau saat menu terbuka */
+  var nav = document.querySelector('.nav');
+  function syncNav() {
+    if (!nav) return;
+    var solid = window.scrollY > 40 || nav.classList.contains('open');
+    nav.classList.toggle('is-solid', solid);
+  }
+  if (nav) {
+    syncNav();
+    window.addEventListener('scroll', syncNav, { passive: true });
+    var t = document.querySelector('.nav__toggle');
+    if (t) t.addEventListener('click', function () { setTimeout(syncNav, 0); });
+  }
+
+  /* Hero carousel: auto-crossfade 5 detik, tanpa panah/indikator, jeda hanya saat fokus keyboard */
+  var hero = document.querySelector('[data-hero]');
+  if (hero) {
+    var bgs = hero.querySelectorAll('.hero__slide');
+    var photos = hero.querySelectorAll('.hero__photo');
+    var n = bgs.length, i = 0, paused = false;
+    if (n > 1 && !reduce) {
+      var go = function (k) {
+        for (var j = 0; j < n; j++) {
+          bgs[j].classList.toggle('is-active', j === k);
+          if (photos[j]) photos[j].classList.toggle('is-active', j === k);
+        }
+      };
+      hero.addEventListener('focusin', function () { paused = true; });
+      hero.addEventListener('focusout', function () { paused = false; });
+      setInterval(function () {
+        if (document.hidden || paused) return;
+        i = (i + 1) % n;
+        go(i);
+      }, 5000);
+    }
+  }
+})();

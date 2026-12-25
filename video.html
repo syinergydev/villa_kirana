@@ -26,27 +26,34 @@
 </head>
 <body>
 <a class="skip" href="#konten">Lewati ke konten</a>
-<header class="nav" id="navbar">
+<header class="nav nav--hero" id="navbar">
   <div class="nav__inner">
     <a class="brand" href="index.html" aria-label="Villa Kirana Pacet - beranda">
-      <img src="assets/img/logo.png" alt="Logo Villa Kirana" width="46" height="57">
+      <img src="assets/img/logo.svg" alt="Logo Villa Kirana" width="40" height="48">
       <span class="brand__text"><span class="brand__name">Villa Kirana</span><span class="brand__sub">Pacet · Mojokerto</span></span>
     </a>
     <ul class="nav__links" id="menu">
-      <li><a href="index.html">Beranda</a></li><li><a href="tentang.html">Tentang Villa</a></li><li><a href="fasilitas.html">Fasilitas</a></li><li><a href="galeri.html">Galeri</a></li><li><a href="video.html" aria-current="page">Video</a></li><li><a href="lokasi.html">Lokasi</a></li><li class="nav__mob-cta"><a class="btn" href="https://wa.me/628123047825?text=Halo%2C%20saya%20ingin%20menanyakan%20ketersediaan%20Villa%20Kirana%20Pacet%20untuk%20tanggal%20menginap%20saya.%20Mohon%20informasi%20harga%20dan%20fasilitasnya.%20Terima%20kasih." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 20.5l1.2-4.1A8.5 8.5 0 1 1 8 19.3z"/><path d="M9 8.8c0 3.3 2.9 6.2 6.2 6.2l1-1.2-1.9-1-.9.7c-.9-.4-2.1-1.6-2.5-2.5l.7-.9-1-1.9z" fill="currentColor" stroke="none"/></svg> Reservasi WhatsApp</a></li>
+      <li><a href="index.html">Beranda</a></li><li><a href="tentang.html">Tentang Villa</a></li><li><a href="fasilitas.html">Fasilitas</a></li><li><a href="galeri.html">Galeri</a></li><li><a href="video.html" aria-current="page">Video</a></li><li><a href="artikel.html">Artikel</a></li><li><a href="lokasi.html">Lokasi</a></li><li class="nav__mob-cta"><a class="btn" href="https://wa.me/628123047825?text=Halo%2C%20saya%20ingin%20menanyakan%20ketersediaan%20Villa%20Kirana%20Pacet%20untuk%20tanggal%20menginap%20saya.%20Mohon%20informasi%20harga%20dan%20fasilitasnya.%20Terima%20kasih." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 20.5l1.2-4.1A8.5 8.5 0 1 1 8 19.3z"/><path d="M9 8.8c0 3.3 2.9 6.2 6.2 6.2l1-1.2-1.9-1-.9.7c-.9-.4-2.1-1.6-2.5-2.5l.7-.9-1-1.9z" fill="currentColor" stroke="none"/></svg> Reservasi WhatsApp</a></li>
     </ul>
     <div class="nav__cta"><a class="btn btn--primary" href="https://wa.me/628123047825?text=Halo%2C%20saya%20ingin%20menanyakan%20ketersediaan%20Villa%20Kirana%20Pacet%20untuk%20tanggal%20menginap%20saya.%20Mohon%20informasi%20harga%20dan%20fasilitasnya.%20Terima%20kasih." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 20.5l1.2-4.1A8.5 8.5 0 1 1 8 19.3z"/><path d="M9 8.8c0 3.3 2.9 6.2 6.2 6.2l1-1.2-1.9-1-.9.7c-.9-.4-2.1-1.6-2.5-2.5l.7-.9-1-1.9z" fill="currentColor" stroke="none"/></svg> Reservasi</a></div>
     <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="menu" aria-label="Buka menu"><span></span></button>
   </div>
 </header>
 <main id="konten">
-<section class="page-hero">
-  <div class="wrap">
-    <p class="crumb"><a href="index.html">Beranda</a> / Video</p>
-    <h1 class="rise">Intip Suasana <em>Villa</em></h1>
-    <p class="lead rise rise--d2">Tonton langsung suasana Villa Kirana Pacet. Pilih video lain di bawah, pemutar utama akan berganti otomatis.</p>
+<section class="hero hero--inner" data-hero aria-label="Villa Kirana Pacet">
+  <div class="hero__bg" aria-hidden="true"><div class="hero__slide is-active" style="background-image:url(assets/img/pool-malam.webp)"></div></div>
+  <div class="hero__shade" aria-hidden="true"></div>
+  <div class="wrap hero__grid">
+    <div class="hero__text">
+      
+      <nav class="hero__crumb" aria-label="Breadcrumb"><a href="index.html">Beranda</a> / Video</nav><h1 class="rise rise--d1">Intip Suasana <em>Villa</em></h1>
+      <p class="hero__lead rise rise--d2">Tonton langsung suasana Villa Kirana Pacet. Pilih video lain di bawah, pemutar utama akan berganti otomatis.</p>
+      
+    </div>
+    <div class="hero__stage rise rise--img"><img class="hero__photo is-active" src="assets/img/pool-malam.webp" width="640" height="640" alt="Foto Villa Kirana Pacet - Video" fetchpriority="high" aria-hidden="false"></div>
   </div>
 </section>
+
 <section class="section section--tight">
   <div class="wrap">
     <div class="video-stage reveal" data-video-stage>
@@ -56,6 +63,7 @@
         <span class="yt-facade__title">Suasana kolam renang villa</span>
       </button>
     </div>
+    <p class="video-hint">Geser ke samping untuk video lainnya</p>
     <div class="video-list" role="group" aria-label="Pilih video">
       <button class="vid-btn" type="button" data-video-id="OyH8e2qwyPg" data-thumb="assets/img/video/thumb-utama.webp" data-title="Suasana kolam renang villa" aria-pressed="false" aria-label="Putar: Suasana kolam renang villa">
   <img src="assets/img/video/thumb-utama.webp" width="480" height="270" loading="lazy" alt="Cuplikan Suasana kolam renang villa">
@@ -102,12 +110,12 @@
   <div class="wrap">
     <div class="footer__grid">
       <div class="footer__brand">
-        <img src="assets/img/logo.png" alt="Logo Villa Kirana Pacet" width="60" height="75">
+        <img src="assets/img/logo.svg" alt="Logo Villa Kirana Pacet" width="64" height="77">
         <p>Villa Kirana Pacet, penginapan asri dengan kolam renang dan suasana tenang di Pacet, Mojokerto, Jawa Timur.</p>
       </div>
       <div>
         <h4>Navigasi</h4>
-        <ul><li><a href="index.html">Beranda</a></li><li><a href="tentang.html">Tentang Villa</a></li><li><a href="fasilitas.html">Fasilitas</a></li><li><a href="galeri.html">Galeri</a></li><li><a href="video.html">Video</a></li><li><a href="lokasi.html">Lokasi</a></li></ul>
+        <ul><li><a href="index.html">Beranda</a></li><li><a href="tentang.html">Tentang Villa</a></li><li><a href="fasilitas.html">Fasilitas</a></li><li><a href="galeri.html">Galeri</a></li><li><a href="video.html">Video</a></li><li><a href="artikel.html">Artikel</a></li><li><a href="lokasi.html">Lokasi</a></li><li><a href="faq.html">FAQ</a></li></ul>
       </div>
       <div>
         <h4>Hubungi &amp; Ikuti</h4>
