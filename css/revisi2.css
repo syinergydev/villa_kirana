@@ -1,0 +1,63 @@
+/* Revisi 2: ivory + hijau hutan + kayu + kuning dinding villa */
+:root{--forest:#24543A;--forest-deep:#173B29;--forest-ink:#0F271B;--ivory:#FAF6EC;--cream:#F1E9D8;--sage-soft:#E4E9DC;--charcoal:#222821;--muted:#4F574C;--sun:#E5B04A;--wood:#8A5A34}
+body{background:var(--ivory);color:var(--charcoal)}
+.eyebrow{color:var(--wood)} .hero .eyebrow,.section--forest .eyebrow{color:var(--sun)}
+h1,h2,h3{text-wrap:balance}
+/* hero sinematik penuh */
+.hero__stage{display:none}
+.hero__slide{inset:0;filter:none;transform:none}
+.hero.hero--full{min-height:100vh;min-height:100dvh;align-items:flex-end}
+.hero__grid,.hero .hero__grid{grid-template-columns:minmax(0,1fr)}
+.hero__shade{background:linear-gradient(180deg,rgba(10,28,18,.5),rgba(10,28,18,.3) 40%,rgba(10,28,18,.88))}
+.hero__pause{position:absolute;left:16px;bottom:16px;z-index:3;min-width:44px;min-height:44px;border-radius:99px;border:1px solid #fff8;background:#0006;color:#fff;font:14px var(--sans);padding:0 16px;cursor:pointer}
+/* 50:50 di semua perangkat */
+.split,.split--rev,.art-row,.ed-item{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr)!important;align-items:center;gap:clamp(12px,4vw,72px)}
+.split>*,.ed-item>*{min-width:0;overflow-wrap:break-word}
+.split--rev .split__media,.art-row.split--rev .split__media{order:2}
+.split__media img,.ed-item img{width:100%;height:100%;aspect-ratio:4/5;object-fit:cover;border-radius:clamp(12px,2vw,22px)}
+.editorial{grid-template-columns:minmax(0,1fr)!important;gap:clamp(24px,5vw,56px)}
+.ed-item,.ed-item--wide,.ed-item--narrow,.ed-item--offset{grid-column:auto;margin-top:0}
+.ed-item:nth-child(even) img{order:2}
+.ed-copy{padding:0}
+/* galeri & artikel geser */
+.swipe{display:grid;grid-auto-flow:column;grid-auto-columns:32%;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;margin:20px 0 8px;padding-bottom:8px}
+.swipe>*{scroll-snap-align:start}
+.swipe img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:16px}
+.swipe .card{text-decoration:none;color:inherit;font:600 clamp(18px,2vw,24px)/1.2 var(--serif)}
+.swipe__hint{display:none;font-size:13px;color:var(--muted)}
+/* menu */
+.drop{position:relative;list-style:none}
+.drop__btn{background:none;border:0;font:inherit;color:inherit;cursor:pointer;padding:9px 11px}
+.nav--hero:not(.is-solid) .drop__btn{color:var(--ivory)}
+.drop ul{display:none;list-style:none;margin:0;padding:6px;position:absolute;top:100%;right:0;min-width:160px;background:var(--ivory);border-radius:14px;box-shadow:var(--shadow)}
+.drop.open ul{display:block}
+.drop ul a,.nav--hero:not(.is-solid) .drop ul a{display:block;color:var(--forest-deep)!important}
+.brand img{width:auto;height:44px;object-fit:contain}
+/* formulir */
+.resv{padding-top:calc(var(--nav-h) + 48px)}
+.resv .split__media{align-self:stretch}
+.resv h1{font-size:clamp(28px,5vw,60px)}
+.form{display:grid;gap:12px}
+.form label{display:grid;gap:4px;font-weight:500;font-size:14px}
+.form input,.form textarea{width:100%;min-width:0;font:16px var(--sans);padding:10px;border:1px solid #24543a55;border-radius:10px;background:#fff;color:var(--charcoal)}
+.form__err{color:#A12A14;margin:0}
+@media(max-width:960px){
+ .drop__btn{display:none}.drop ul{display:block;position:static;box-shadow:none;background:none;padding:0}
+ .nav--hero .nav.open .drop ul a{color:inherit}
+ .swipe{grid-auto-columns:62%}.swipe__hint{display:block}
+ .nav.open{max-height:calc(100dvh - 20px);overflow-y:auto}
+}
+@media(max-width:640px){
+ .wrap{padding-left:14px;padding-right:14px}
+ .split h2,.ed-copy h3,.art-list-title,.resv h1{font-size:clamp(19px,5.6vw,28px);line-height:1.15}
+ .split p,.split li,.ed-copy p,.split .text-link{font-size:13.5px;line-height:1.5}
+ .split .btn{width:100%;padding:10px;font-size:13px}
+ .split ul{padding-left:0}
+ .split__media{align-self:stretch}
+ .split__media img,.ed-item img{aspect-ratio:auto;min-height:190px;max-height:420px}
+}
+@media(max-width:350px){ /* layar sangat sempit: satu kolom agar terbaca */
+ .split,.split--rev,.art-row,.ed-item{grid-template-columns:minmax(0,1fr)!important}
+ .split--rev .split__media,.art-row.split--rev .split__media,.ed-item:nth-child(even) img{order:0}
+ .split__media img,.ed-item img{aspect-ratio:4/3;height:auto}
+}

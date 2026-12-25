@@ -175,8 +175,10 @@
           if (photos[j]) photos[j].classList.toggle('is-active', j === k);
         }
       };
-      hero.addEventListener('focusin', function () { paused = true; });
-      hero.addEventListener('focusout', function () { paused = false; });
+      var pb = document.createElement('button');
+      pb.type = 'button'; pb.className = 'hero__pause'; pb.textContent = 'Jeda foto';
+      pb.addEventListener('click', function () { paused = !paused; pb.textContent = paused ? 'Putar foto' : 'Jeda foto'; });
+      hero.appendChild(pb);
       setInterval(function () {
         if (document.hidden || paused) return;
         i = (i + 1) % n;

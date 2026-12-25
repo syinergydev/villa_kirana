@@ -1,18 +1,10 @@
-# Villa Kirana Pacet - Website Statis
+# Villa Kirana Pacet - Revisi 2
+Preview: `python3 -m http.server 8000` di folder ini, buka http://localhost:8000
+GitHub Pages: unggah isi folder ke repo, lalu Settings > Pages > Deploy from branch > main / root.
+Sitemap, robots.txt, dan canonical belum dibuat karena domain final belum ada.
 
-Status: DEMO, belum dipublikasikan. Tunggu persetujuan pemilik sebelum deploy.
+## Perlu dikonfirmasi pemilik
+Jumlah kamar, kapasitas, harga, jam check-in/out, aturan menginap, parkir, fasilitas lain, titik Maps, kode pos (dipakai 61374, listing lama menulis 61377), dan keempat video.
 
-## Struktur
-- index.html (Beranda), tentang.html, fasilitas.html, galeri.html, video.html, lokasi.html
-- css/style.css, js/main.js
-- assets/img (foto, logo, thumbnail video, og-image)
-
-## Deploy ke GitHub Pages
-1. Upload seluruh isi folder ini ke root repository (bukan folder induk).
-2. Settings > Pages > Deploy from branch > main / root.
-3. Setelah domain final ada, ganti alamat di og:image/og:url dan tambahkan canonical.
-
-## Catatan
-- Semua path relatif, tanpa backend dan database.
-- Font dimuat dari Google Fonts (Cormorant Garamond, Outfit), dengan fallback serif/sans.
-- Pemutar YouTube hanya dimuat saat pengunjung menekan play (youtube-nocookie).
+## Foto yang dibutuhkan (ideal lebar minimal 1920 px)
+Kolam siang dan malam, fasad, teras, kamar tidur, kamar mandi, ruang keluarga, dapur, parkir, pemandangan.
