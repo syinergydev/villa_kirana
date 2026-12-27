@@ -61,3 +61,4 @@ h1,h2,h3{text-wrap:balance}
  .split--rev .split__media,.art-row.split--rev .split__media,.ed-item:nth-child(even) img{order:0}
  .split__media img,.ed-item img{aspect-ratio:4/3;height:auto}
 }
+.price-grid{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));margin-top:20px}.price-card{background:#fff;border:1px solid rgba(0,0,0,.08);border-radius:18px;padding:24px}.price{font-family:Georgia,'Cormorant Garamond',serif;font-size:clamp(26px,3vw,34px);margin:8px 0 0}.price small{font-size:14px;font-family:inherit;color:#666}
