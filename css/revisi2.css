@@ -62,3 +62,26 @@ h1,h2,h3{text-wrap:balance}
  .split__media img,.ed-item img{aspect-ratio:4/3;height:auto}
 }
 .price-grid{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));margin-top:20px}.price-card{background:#fff;border:1px solid rgba(0,0,0,.08);border-radius:18px;padding:24px}.price{font-family:Georgia,'Cormorant Garamond',serif;font-size:clamp(26px,3vw,34px);margin:8px 0 0}.price small{font-size:14px;font-family:inherit;color:#666}
+
+.arsip-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:12px;margin-top:24px}
+.arsip-item{margin:0;border-radius:14px;overflow:hidden;background:#e9eee9;aspect-ratio:1/1}
+.arsip-item img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .6s var(--ease,ease)}
+.arsip-item:hover img{transform:scale(1.04)}
+@media(max-width:640px){.wa-float{width:46px!important;height:46px!important;right:12px!important;bottom:12px!important}.map-card__pin{width:48px!important;height:48px!important;top:18px!important;right:18px!important}}
+
+.wa-float{background:#25D366!important;color:#fff!important;box-shadow:0 12px 28px -8px rgba(37,211,102,.7)!important}
+.wa-float svg{width:30px;height:30px}
+.swipe.interior{grid-auto-columns:46%}
+.swipe-item{margin:0;position:relative}
+.swipe-item img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:16px;display:block}
+.swipe-item figcaption{font-size:13px;color:#666;margin-top:8px}
+@media(max-width:760px){.split{grid-template-columns:minmax(0,1fr)!important;gap:24px!important}
+.split__media img{aspect-ratio:4/3!important;max-height:300px;width:100%;height:auto}
+.split__media{order:-1}.swipe.interior{grid-auto-columns:70%}}
+@media(max-width:760px){
+ .price-grid{display:grid;grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:80%;overflow-x:auto;scroll-snap-type:x mandatory;gap:12px;padding:4px 2px 12px;margin-top:16px;-webkit-overflow-scrolling:touch}
+ .price-card{scroll-snap-align:start;padding:22px 20px}
+ .price{font-size:26px;line-height:1.15}
+ .price small{display:block;margin-top:6px;font-size:14px}
+ #harga .swipe__hint{display:block}
+}
