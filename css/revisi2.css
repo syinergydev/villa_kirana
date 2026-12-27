@@ -85,3 +85,37 @@ h1,h2,h3{text-wrap:balance}
  .price small{display:block;margin-top:6px;font-size:14px}
  #harga .swipe__hint{display:block}
 }
+
+/* ===== Revisi 7: 50:50 tetap dari 320px (hanya pada .split--50) ===== */
+.split.split--50{display:grid!important;grid-template-columns:minmax(0,1fr) minmax(0,1fr)!important;align-items:center;gap:clamp(12px,3vw,48px)!important}
+.split.split--50>*{min-width:0}
+.split.split--50 .split__media{width:100%;order:0!important}
+.split.split--50.split--rev .split__media{order:2!important}
+.split.split--50 .split__media img{width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;border-radius:16px}
+.split.split--50 .map-embed{position:relative;min-height:340px;aspect-ratio:auto;border-radius:18px;overflow:hidden;background:#dfe7e0;box-shadow:var(--shadow,0 10px 30px -12px rgba(0,0,0,.25))}
+.split.split--50 .map-embed iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+@media(max-width:760px){
+ .split.split--50{gap:14px!important}
+ .split.split--50 > div:not(.split__media){max-height:min(460px,64vh);overflow-y:auto;overscroll-behavior:contain;padding-right:6px;-webkit-overflow-scrolling:touch}
+ .split.split--50 .split__media img{aspect-ratio:3/4}
+ .split.split--50 .map-embed{min-height:300px}
+}
+@media(max-width:480px){
+ .split.split--50 h2{font-size:clamp(19px,6vw,24px);line-height:1.18}
+ .split.split--50 p,.split.split--50 li{font-size:14px;line-height:1.6}
+ .split.split--50 .eyebrow{font-size:11px;letter-spacing:.16em}
+ .split.split--50 .btn{width:100%;padding:11px 10px;font-size:12px;letter-spacing:.04em}
+ .split.split--50 .btn-row{gap:8px;flex-direction:column;align-items:stretch}
+}
+/* ===== Header proporsional di HP ===== */
+@media(max-width:480px){
+ .nav__inner{padding:0 8px 0 10px;gap:8px}
+ .brand{gap:8px}
+ .brand img{height:38px}
+ .brand__name{font-size:17px}
+ .nav__toggle{width:42px;height:42px}
+}
+@media(max-width:360px){
+ .brand__name{font-size:15px}
+ .brand img{height:34px}
+}
