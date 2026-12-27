@@ -119,3 +119,14 @@ h1,h2,h3{text-wrap:balance}
  .brand__name{font-size:15px}
  .brand img{height:34px}
 }
+
+/* ===== Revisi lanjutan: video Tentang Villa & lokasi seimbang ===== */
+.video-frame{aspect-ratio:4/5;background:#0e2a1e;border-radius:18px;overflow:hidden;display:flex;align-items:center;justify-content:center;box-shadow:var(--shadow,0 10px 30px -12px rgba(0,0,0,.25))}
+.video-frame video{width:100%;height:100%;object-fit:contain;display:block;background:#0e2a1e}
+.split.split--50.split--loc{align-items:stretch}
+.split.split--50.split--loc .map-embed{min-height:100%;height:100%;aspect-ratio:auto}
+.split.split--50.split--loc>div:not(.split__media){display:flex;flex-direction:column;justify-content:center}
+@media(max-width:760px){
+ .video-frame{aspect-ratio:9/16;max-height:520px}
+ .split.split--50.split--loc .map-embed{min-height:300px}
+}
